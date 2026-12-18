@@ -1,4 +1,4 @@
-source(file.path(Sys.getenv("HUMANTM_CODE_DIR", "."), "04_DE_enrich_functions.R"))
+source("04_DE_enrich_functions.R")
 
 # 1. Donor-level differential expression
 obj <- qs2::qs_read('HumanTM/soupx_anno.qs2')

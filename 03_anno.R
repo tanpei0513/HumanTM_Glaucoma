@@ -3,7 +3,7 @@ library(scCustomize)
 library(COSG)
 library(ggplot2)
 
-source(file.path(Sys.getenv("HUMANTM_CODE_DIR", "."), "00_pp_functions.R"))
+source("00_pp_functions.R")
 
 # 1. Broad annotation using known markers and COSG
 data_norm <- qs2::qs_read('HumanTM/soupx_norm.qs2')

@@ -5,7 +5,7 @@ library(tidyr)
 library(dplyr)
 library(plyr)
 
-source(file.path(Sys.getenv("HUMANTM_CODE_DIR", "."), "00_pp_functions.R"))
+source("00_pp_functions.R")
 
 # 1. Ambient RNA correction per Cell Ranger sample
 count_path <- "HumanTM/cellranger"
